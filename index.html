@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisator Kurs Dolar via Musik by:Jstar7</title>
+    <link rel="stylesheet" href="rupiah.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-kurs">
+            <p class="title">1 Dolar Amerika Serikat sama dengan</p>
+            <h1 id="nilai-kurs">17.919,00 Rupiah Indonesia</h1>
+            <p class="timestamp">Visualizer Musik Aktif • Dari Audio Frekuensi by:Jstar7</p>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="graphCanvas"></canvas>
+        </div>
+
+        <div class="control-box">
+            <label id="upload-label" for="audio-upload" class="upload-btn">
+                <span>Upload MP3 Musik Anda</span>
+                <input type="file" id="audio-upload" accept="audio/mp3" />
+            </label>
+
+            <div id="player-container" class="player-container hidden">
+                <audio id="audio-element" controls></audio>
+                <button id="delete-btn" class="delete-btn" title="Hapus Musik">&times;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="rupiah.js"></script>
+</body>
+</html>
